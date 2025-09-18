@@ -1,0 +1,6 @@
+@BasketballBoardAPI_HostAddress = http://localhost:5187
+
+GET {{BasketballBoardAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
